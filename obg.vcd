@@ -1,0 +1,47 @@
+$date
+	Thu Mar  5 20:01:37 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module OBG_tb $end
+$var wire 4 ! Pflow [3:0] $end
+$var wire 8 " Correctdata [7:0] $end
+$var reg 8 # corruptdata [7:0] $end
+$var reg 8 $ datain [7:0] $end
+$scope module dut1 $end
+$var wire 8 % Data [7:0] $end
+$var wire 8 & data [7:0] $end
+$var wire 4 ' P [3:0] $end
+$upscope $end
+$scope module dut2 $end
+$var wire 4 ( P [3:0] $end
+$var wire 8 ) data [7:0] $end
+$var wire 4 * S [3:0] $end
+$var reg 8 + Cdata [7:0] $end
+$var reg 8 , temp [7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1 ,
+b10101010 +
+b11 *
+b10101011 )
+b100 (
+b100 '
+b10101010 &
+b10101010 %
+b10101010 $
+b10101011 #
+b10101010 "
+b100 !
+$end
+#10
